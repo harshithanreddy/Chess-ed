@@ -1,4 +1,4 @@
-"""MetaLens dashboard: reads ONLY the small, committed files in data/aggregated/.
+"""Chess-ed dashboard: reads ONLY the small, committed files in data/aggregated/.
 Never touches data/raw or data/processed, so it runs after those are deleted,
 and deploys to Streamlit Community Cloud straight from the repo.
 
@@ -20,7 +20,7 @@ AGG_DIR = Path(__file__).resolve().parents[1] / "data" / "aggregated"
 st.set_page_config(page_title="MetaLens", layout="wide", page_icon="♞")
 inject_theme()
 banner(
-    "MetaLens",
+    "Chess-ed",
     "Game analytics on 100M+ Lichess games -- opening meta shift, matchmaking "
     "fairness, and player retention, framed for a game-studio audience.",
 )
